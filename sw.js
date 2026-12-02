@@ -1,4 +1,4 @@
-const CACHE="maomao-yuan-shell-07273c089268";
+const CACHE="maomao-yuan-shell-aee805953866";
 const PRECACHE=["app-CXo5shPv.js","bank-update-B5WV-uWz.js","docx-B3hLt0gx.js","favicon.svg","index-i_p9uZIZ.css","index.html","manifest.json","release.json","runtime-config.js"];
 const ROOT=new URL('./',self.registration.scope);
 self.addEventListener('install',event=>{
