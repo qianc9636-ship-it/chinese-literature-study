@@ -1,0 +1,15 @@
+{
+  "builtAt": "2026-12-02T05:42:25.810Z",
+  "sourceCommit": "9b74705571ec87670651508f263e9a5fe1f4c3d0",
+  "bankVersion": "yuan-2942c7b38f62",
+  "questions": 170,
+  "counts": {
+    "名词解释": 120,
+    "简答题": 22,
+    "作品分析题": 21,
+    "论述题": 7,
+    "total": 170
+  },
+  "base": "/chinese-literature-study/",
+  "syncConfigured": true
+}
