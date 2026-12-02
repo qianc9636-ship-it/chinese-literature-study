@@ -1,5 +1,5 @@
-const CACHE="maomao-yuan-shell-402157fdf418";
-const PRECACHE=["app-B20uEgRT.js","bank-update-B5WV-uWz.js","docx-Bcgtzl-C.js","favicon.svg","index-CE6NF-14.css","index.html","manifest.json","release.json","runtime-config.js"];
+const CACHE="maomao-yuan-shell-3a9c214a0fc9";
+const PRECACHE=["app-BGDXCwOM.js","bank-update-B5WV-uWz.js","docx-nU0a4cFj.js","favicon.svg","index-C6aCOGHU.css","index.html","manifest.json","release.json","runtime-config.js"];
 const ROOT=new URL('./',self.registration.scope);
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll((PRECACHE.length?PRECACHE:['','favicon.svg','manifest.json']).map(path=>new URL(path,ROOT).href))));

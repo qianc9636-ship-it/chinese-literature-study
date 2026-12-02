@@ -1,2 +1,2 @@
 // Public connection settings only; never put administrator keys here.
-window.MAOMAO_RUNTIME = {"apiBase":"https://maomao-yuan-literature-cq.satiny-note-9705.chatgpt.site","mode":"shared","base":"/chinese-literature-study/","release":"2026-12-02T10:27:46.639Z"};
+window.MAOMAO_RUNTIME = {"apiBase":"https://maomao-yuan-literature-cq.satiny-note-9705.chatgpt.site","mode":"shared","base":"/chinese-literature-study/","release":"2026-12-02T11:16:01.050Z"};
