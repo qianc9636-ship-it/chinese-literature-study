@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-02T09:33:49.815Z",
-  "sourceCommit": "bc056c0cc3dfcfb1b1e41e38eaeb085ede952570",
+  "builtAt": "2026-12-02T10:27:46.639Z",
+  "sourceCommit": "9cdd11c8d565ba2ccb83084fa29e7de6196c54aa",
   "bankVersion": "yuan-2942c7b38f62",
   "questions": 170,
   "counts": {
@@ -9,6 +9,11 @@
     "作品分析题": 21,
     "论述题": 7,
     "total": 170
+  },
+  "cloze": {
+    "sources": 75,
+    "variants": 225,
+    "blanks": 837
   },
   "base": "/chinese-literature-study/",
   "syncConfigured": true
